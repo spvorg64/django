@@ -1,0 +1,31 @@
+###
+GET http://localhost:8000/list_routes/
+
+
+###
+GET http://localhost:8000/urls2/bye1/bye2/bye3/
+
+
+###
+GET http://localhost:8000/hello/
+
+
+###
+GET http://localhost:8000/urls2/weather/heat/
+
+
+###
+GET http://localhost:8000/urls2/weather/heat_method/
+
+
+###
+GET http://localhost:8000/urls2/weather/mild/
+
+
+###
+GET http://localhost:8000/urls2/tuple/tuple/
+
+
+###
+GET http://localhost:8000/urls2/tuple/
+
